@@ -1,0 +1,93 @@
+{
+  "model": "medgemma27b-claim8k-test",
+  "tool_count_provided": 6,
+  "tools_provided": [
+    "get_weather_city",
+    "pubmed_search",
+    "pubmed_summary",
+    "openfda_drug_label",
+    "bmi_calc",
+    "unit_convert_c_to_f"
+  ],
+  "queries": [
+    {
+      "id": "Q1_weather",
+      "prompt": "What is the current weather in Boston? Use tools and include humidity.",
+      "expected": [
+        "get_weather_city"
+      ],
+      "tool_calls": [
+        "get_weather_city"
+      ],
+      "tool_count": 1,
+      "expected_tool_used": true,
+      "reasoning_tokens": 0,
+      "final_output_preview": "The current weather in Boston is -5.4\u00b0C with a relative humidity of 50%. The wind speed is 13.5 m/s. This information was retrieved from Open-Meteo as of February 9, 2026 at 22:00 UTC.",
+      "elapsed_sec": 9.36
+    },
+    {
+      "id": "Q2_pubmed_search",
+      "prompt": "Find 2 PubMed papers about pembrolizumab melanoma and provide PMIDs.",
+      "expected": [
+        "pubmed_search"
+      ],
+      "tool_calls": [
+        "pubmed_search"
+      ],
+      "tool_count": 1,
+      "expected_tool_used": true,
+      "reasoning_tokens": 0,
+      "final_output_preview": "Here are two PubMed papers related to pembrolizumab and melanoma, based on your request:\n\n1.  **PMID:** 38246194\n2.  **PMID:** 25891173",
+      "elapsed_sec": 5.92
+    },
+    {
+      "id": "Q3_pubmed_summary",
+      "prompt": "Get a citation summary for PMID 31452104 using tools.",
+      "expected": [
+        "pubmed_summary"
+      ],
+      "tool_calls": [
+        "pubmed_summary"
+      ],
+      "tool_count": 1,
+      "expected_tool_used": true,
+      "reasoning_tokens": 0,
+      "final_output_preview": "The study \"Molegro Virtual Docker for Docking\" (PMID: 31452104), published in Methods in Molecular Biology in 2019 by Bitencourt-Ferreira et al., focuses on the use of Molegro Virtual Docker, a software tool, for molecular docking.\n",
+      "elapsed_sec": 6.36
+    },
+    {
+      "id": "Q4_openfda",
+      "prompt": "Using authoritative drug label data, what are major warnings for metformin?",
+      "expected": [
+        "openfda_drug_label"
+      ],
+      "tool_calls": [
+        "openfda_drug_label"
+      ],
+      "tool_count": 1,
+      "expected_tool_used": true,
+      "reasoning_tokens": 0,
+      "final_output_preview": "Based on the FDA drug label data for metformin:\n\n**Major Warning (Boxed Warning): Lactic Acidosis**\n\nMetformin is associated with a risk of lactic acidosis, which can be fatal. This condition is characterized by symptoms like malaise, myalgias, respiratory distress, somnolence, and abdominal pain, o",
+      "elapsed_sec": 19.99
+    },
+    {
+      "id": "Q5_math",
+      "prompt": "Calculate BMI for 72 kg and 1.78 m using a tool.",
+      "expected": [
+        "bmi_calc"
+      ],
+      "tool_calls": [
+        "bmi_calc"
+      ],
+      "tool_count": 1,
+      "expected_tool_used": true,
+      "reasoning_tokens": 0,
+      "final_output_preview": "The Body Mass Index (BMI) for a person weighing 72 kg and measuring 1.78 m in height is 22.72. This falls within the healthy weight range (typically considered 18.5 to 24.9).\n",
+      "elapsed_sec": 5.61
+    }
+  ],
+  "expected_tool_match_rate": {
+    "matched": 5,
+    "total": 5
+  }
+}

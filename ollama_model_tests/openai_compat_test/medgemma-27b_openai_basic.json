@@ -1,0 +1,1 @@
+{"id":"chatcmpl-755","object":"chat.completion","created":1770666153,"model":"hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M","system_fingerprint":"fp_ollama","choices":[{"index":0,"message":{"role":"assistant","content":"Hello there!\n"},"finish_reason":"stop"}],"usage":{"prompt_tokens":15,"completion_tokens":5,"total_tokens":20}}

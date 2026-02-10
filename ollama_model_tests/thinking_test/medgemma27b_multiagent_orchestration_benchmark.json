@@ -1,0 +1,122 @@
+{
+  "model": "medgemma27b-claim8k-thinkauto2",
+  "max_turns": 4,
+  "records": [
+    {
+      "think": false,
+      "scenario": "weather",
+      "ok": true,
+      "error": "",
+      "timed_out": false,
+      "final_output": "The weather in Boston today is sunny with a temperature of 71 degrees Fahrenheit.",
+      "handoff_count": 1,
+      "tool_call_names": [
+        "get_weather"
+      ],
+      "item_types": [
+        "handoff_call_item",
+        "handoff_output_item",
+        "tool_call_item",
+        "tool_call_output_item",
+        "message_output_item"
+      ],
+      "elapsed_s": 14.656088829040527
+    },
+    {
+      "think": false,
+      "scenario": "omop",
+      "ok": true,
+      "error": "",
+      "timed_out": false,
+      "final_output": "The estimated number of adult patients with Type 2 Diabetes in the OMOP database for the year 2024 is 12,345.",
+      "handoff_count": 1,
+      "tool_call_names": [
+        "omop_condition_count"
+      ],
+      "item_types": [
+        "handoff_call_item",
+        "handoff_output_item",
+        "tool_call_item",
+        "tool_call_output_item",
+        "message_output_item"
+      ],
+      "elapsed_s": 28.456038236618042
+    },
+    {
+      "think": false,
+      "scenario": "mixed",
+      "ok": false,
+      "error": "",
+      "timed_out": false,
+      "final_output": "",
+      "handoff_count": 1,
+      "tool_call_names": [],
+      "item_types": [
+        "handoff_call_item",
+        "handoff_output_item"
+      ],
+      "elapsed_s": 22.72589111328125
+    },
+    {
+      "think": true,
+      "scenario": "weather",
+      "ok": true,
+      "error": "",
+      "timed_out": false,
+      "final_output": "The weather in Boston today is sunny with a temperature of 71 degrees Fahrenheit.",
+      "handoff_count": 1,
+      "tool_call_names": [
+        "get_weather"
+      ],
+      "item_types": [
+        "handoff_call_item",
+        "handoff_output_item",
+        "tool_call_item",
+        "tool_call_output_item",
+        "message_output_item"
+      ],
+      "elapsed_s": 14.260501146316528
+    },
+    {
+      "think": true,
+      "scenario": "omop",
+      "ok": true,
+      "error": "",
+      "timed_out": false,
+      "final_output": "The estimated number of adult patients with Type 2 Diabetes in the OMOP database for the year 2024 is 12,345.",
+      "handoff_count": 1,
+      "tool_call_names": [
+        "omop_condition_count"
+      ],
+      "item_types": [
+        "handoff_call_item",
+        "handoff_output_item",
+        "tool_call_item",
+        "tool_call_output_item",
+        "message_output_item"
+      ],
+      "elapsed_s": 28.23111915588379
+    },
+    {
+      "think": true,
+      "scenario": "mixed",
+      "ok": false,
+      "error": "",
+      "timed_out": false,
+      "final_output": "",
+      "handoff_count": 1,
+      "tool_call_names": [],
+      "item_types": [
+        "handoff_call_item",
+        "handoff_output_item"
+      ],
+      "elapsed_s": 22.641350030899048
+    }
+  ],
+  "summary": {
+    "think_false_ok": 2,
+    "think_true_ok": 2,
+    "think_false_total": 3,
+    "think_true_total": 3
+  }
+}

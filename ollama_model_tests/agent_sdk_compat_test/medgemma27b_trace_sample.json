@@ -1,0 +1,224 @@
+{
+  "model": "medgemma27b-claim8k-test",
+  "final_output": "Okay, I have received the echo from the ping tool. How can I help you with a medical question?\n",
+  "new_items_types": [
+    "tool_call_item",
+    "tool_call_output_item",
+    "message_output_item"
+  ],
+  "trace_events": [
+    {
+      "event": "start",
+      "trace_id": "trace_d822ab9d8c474050b78e21e07826cadf",
+      "name": "Agent workflow"
+    },
+    {
+      "event": "end",
+      "trace_id": "trace_d822ab9d8c474050b78e21e07826cadf",
+      "name": "Agent workflow"
+    }
+  ],
+  "spans": [
+    {
+      "object": "trace.span",
+      "id": "span_6fdc2b889c7d4c4da7f1efeb",
+      "trace_id": "trace_d822ab9d8c474050b78e21e07826cadf",
+      "parent_id": "span_a21c689ab45541dc9c15f778",
+      "started_at": "2026-02-09T22:06:40.043219+00:00",
+      "ended_at": "2026-02-09T22:06:42.521697+00:00",
+      "span_data": {
+        "type": "generation",
+        "input": [
+          {
+            "content": "Use ping tool when needed.",
+            "role": "system"
+          },
+          {
+            "role": "user",
+            "content": "Use ping with x=hello"
+          }
+        ],
+        "output": [
+          {
+            "content": "",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "tool_calls": [
+              {
+                "id": "call_l8kmxtps",
+                "function": {
+                  "arguments": "{\"x\":\"hello\"}",
+                  "name": "ping"
+                },
+                "type": "function",
+                "index": 0
+              }
+            ]
+          }
+        ],
+        "model": "medgemma27b-claim8k-test",
+        "model_config": {
+          "temperature": null,
+          "top_p": null,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "tool_choice": null,
+          "parallel_tool_calls": null,
+          "truncation": null,
+          "max_tokens": null,
+          "reasoning": null,
+          "verbosity": null,
+          "metadata": null,
+          "store": null,
+          "prompt_cache_retention": null,
+          "include_usage": null,
+          "response_include": null,
+          "top_logprobs": null,
+          "extra_query": null,
+          "extra_body": null,
+          "extra_headers": null,
+          "extra_args": null,
+          "base_url": "http://localhost:11434/v1/"
+        },
+        "usage": {
+          "requests": 1,
+          "input_tokens": 167,
+          "output_tokens": 25,
+          "total_tokens": 192,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        }
+      },
+      "error": null
+    },
+    {
+      "object": "trace.span",
+      "id": "span_bba291e299154ebea5f34511",
+      "trace_id": "trace_d822ab9d8c474050b78e21e07826cadf",
+      "parent_id": "span_a21c689ab45541dc9c15f778",
+      "started_at": "2026-02-09T22:06:42.522248+00:00",
+      "ended_at": "2026-02-09T22:06:42.522723+00:00",
+      "span_data": {
+        "type": "function",
+        "name": "ping",
+        "input": "{\"x\":\"hello\"}",
+        "output": "hello",
+        "mcp_data": null
+      },
+      "error": null
+    },
+    {
+      "object": "trace.span",
+      "id": "span_7818749759dd4f82bbe34d0e",
+      "trace_id": "trace_d822ab9d8c474050b78e21e07826cadf",
+      "parent_id": "span_a21c689ab45541dc9c15f778",
+      "started_at": "2026-02-09T22:06:42.523366+00:00",
+      "ended_at": "2026-02-09T22:06:43.983076+00:00",
+      "span_data": {
+        "type": "generation",
+        "input": [
+          {
+            "content": "Use ping tool when needed.",
+            "role": "system"
+          },
+          {
+            "role": "user",
+            "content": "Use ping with x=hello"
+          },
+          {
+            "role": "assistant",
+            "content": null,
+            "tool_calls": [
+              {
+                "id": "call_l8kmxtps",
+                "type": "function",
+                "function": {
+                  "name": "ping",
+                  "arguments": "{\"x\":\"hello\"}"
+                }
+              }
+            ]
+          },
+          {
+            "role": "tool",
+            "tool_call_id": "call_l8kmxtps",
+            "content": "hello"
+          }
+        ],
+        "output": [
+          {
+            "content": "Okay, I have received the echo from the ping tool. How can I help you with a medical question?\n",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": null,
+            "audio": null,
+            "function_call": null,
+            "tool_calls": null
+          }
+        ],
+        "model": "medgemma27b-claim8k-test",
+        "model_config": {
+          "temperature": null,
+          "top_p": null,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "tool_choice": null,
+          "parallel_tool_calls": null,
+          "truncation": null,
+          "max_tokens": null,
+          "reasoning": null,
+          "verbosity": null,
+          "metadata": null,
+          "store": null,
+          "prompt_cache_retention": null,
+          "include_usage": null,
+          "response_include": null,
+          "top_logprobs": null,
+          "extra_query": null,
+          "extra_body": null,
+          "extra_headers": null,
+          "extra_args": null,
+          "base_url": "http://localhost:11434/v1/"
+        },
+        "usage": {
+          "requests": 1,
+          "input_tokens": 212,
+          "output_tokens": 24,
+          "total_tokens": 236,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        }
+      },
+      "error": null
+    },
+    {
+      "object": "trace.span",
+      "id": "span_a21c689ab45541dc9c15f778",
+      "trace_id": "trace_d822ab9d8c474050b78e21e07826cadf",
+      "parent_id": null,
+      "started_at": "2026-02-09T22:06:40.042784+00:00",
+      "ended_at": "2026-02-09T22:06:43.983837+00:00",
+      "span_data": {
+        "type": "agent",
+        "name": "TraceSample",
+        "handoffs": [],
+        "tools": [
+          "ping"
+        ],
+        "output_type": "str"
+      },
+      "error": null
+    }
+  ]
+}

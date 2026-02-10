@@ -1,0 +1,118 @@
+{
+  "medgemma-27b": {
+    "model": "hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M",
+    "sdk_version": "0.8.1",
+    "responses_api_basic": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four\n",
+      "api": "responses"
+    },
+    "responses_api_tools": {
+      "status": "FAIL",
+      "error": "Error code: 400 - {'error': {'message': 'hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools', 'type': 'api_error', 'param': None, 'code': None}}",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/ali/Downloads/Research 2026/kaggle_challenge/ollama_model_tests/agent_sdk_compat_test/test_agents_sdk_v2.py\", line 83, in test_responses_api_with_tools\n    result = await Runner.run(agent, \"What is the weather in Tokyo?\")\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 219, in run\n    return await runner.run(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 1027, in run\n    turn_result = await model_task\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1370, in run_single_turn\n    new_response = await get_new_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1465, in get_new_response\n    new_response = await model.get_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_responses.py\", line 97, in get_response\n    response = await self._fetch_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_responses.py\", line 320, in _fetch_response\n    response = await self._client.responses.create(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/resources/responses/responses.py\", line 2480, in create\n    return await self._post(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1884, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1669, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': 'hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools', 'type': 'api_error', 'param': None, 'code': None}}\n",
+      "api": "responses"
+    },
+    "chatcompletions_basic": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four\n",
+      "api": "chat_completions"
+    },
+    "chatcompletions_tools": {
+      "status": "FAIL",
+      "error": "Error code: 400 - {'error': {'message': 'hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools', 'type': 'api_error', 'param': None, 'code': None}}",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/ali/Downloads/Research 2026/kaggle_challenge/ollama_model_tests/agent_sdk_compat_test/test_agents_sdk_v2.py\", line 153, in test_chatcompletions_with_tools\n    result = await Runner.run(agent, \"What is the weather in Tokyo?\")\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 219, in run\n    return await runner.run(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 1027, in run\n    turn_result = await model_task\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1370, in run_single_turn\n    new_response = await get_new_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1465, in get_new_response\n    new_response = await model.get_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_chatcompletions.py\", line 73, in get_response\n    response = await self._fetch_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_chatcompletions.py\", line 337, in _fetch_response\n    ret = await self._get_client().chat.completions.create(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/resources/chat/completions/completions.py\", line 2678, in create\n    return await self._post(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1884, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1669, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': 'hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools', 'type': 'api_error', 'param': None, 'code': None}}\n",
+      "api": "chat_completions"
+    },
+    "provider_chatcompletions": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four\n",
+      "api": "provider_chat_completions"
+    },
+    "provider_responses": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four\n",
+      "api": "provider_responses"
+    },
+    "raw_responses_api": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four\n",
+      "response_id": "resp_548864",
+      "response_status": "completed",
+      "usage": {
+        "input_tokens": 21,
+        "output_tokens": 3
+      },
+      "api": "raw_responses"
+    },
+    "raw_responses_tools": {
+      "status": "FAIL",
+      "error": "Error code: 400 - {'error': {'message': 'hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools', 'type': 'api_error', 'param': None, 'code': None}}",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/ali/Downloads/Research 2026/kaggle_challenge/ollama_model_tests/agent_sdk_compat_test/test_agents_sdk_v2.py\", line 282, in test_raw_responses_with_tools\n    response = await client.responses.create(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/resources/responses/responses.py\", line 2480, in create\n    return await self._post(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1884, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1669, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': 'hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools', 'type': 'api_error', 'param': None, 'code': None}}\n",
+      "api": "raw_responses_tools"
+    }
+  },
+  "medgemma-4b": {
+    "model": "MedAIBase/MedGemma1.5:4b",
+    "sdk_version": "0.8.1",
+    "responses_api_basic": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four.",
+      "api": "responses"
+    },
+    "responses_api_tools": {
+      "status": "FAIL",
+      "error": "Error code: 400 - {'error': {'message': 'registry.ollama.ai/MedAIBase/MedGemma1.5:4b does not support tools', 'type': 'api_error', 'param': None, 'code': None}}",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/ali/Downloads/Research 2026/kaggle_challenge/ollama_model_tests/agent_sdk_compat_test/test_agents_sdk_v2.py\", line 83, in test_responses_api_with_tools\n    result = await Runner.run(agent, \"What is the weather in Tokyo?\")\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 219, in run\n    return await runner.run(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 1027, in run\n    turn_result = await model_task\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1370, in run_single_turn\n    new_response = await get_new_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1465, in get_new_response\n    new_response = await model.get_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_responses.py\", line 97, in get_response\n    response = await self._fetch_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_responses.py\", line 320, in _fetch_response\n    response = await self._client.responses.create(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/resources/responses/responses.py\", line 2480, in create\n    return await self._post(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1884, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1669, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': 'registry.ollama.ai/MedAIBase/MedGemma1.5:4b does not support tools', 'type': 'api_error', 'param': None, 'code': None}}\n",
+      "api": "responses"
+    },
+    "chatcompletions_basic": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four",
+      "api": "chat_completions"
+    },
+    "chatcompletions_tools": {
+      "status": "FAIL",
+      "error": "Error code: 400 - {'error': {'message': 'registry.ollama.ai/MedAIBase/MedGemma1.5:4b does not support tools', 'type': 'api_error', 'param': None, 'code': None}}",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/ali/Downloads/Research 2026/kaggle_challenge/ollama_model_tests/agent_sdk_compat_test/test_agents_sdk_v2.py\", line 153, in test_chatcompletions_with_tools\n    result = await Runner.run(agent, \"What is the weather in Tokyo?\")\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 219, in run\n    return await runner.run(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run.py\", line 1027, in run\n    turn_result = await model_task\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1370, in run_single_turn\n    new_response = await get_new_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/run_internal/run_loop.py\", line 1465, in get_new_response\n    new_response = await model.get_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_chatcompletions.py\", line 73, in get_response\n    response = await self._fetch_response(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/agents/models/openai_chatcompletions.py\", line 337, in _fetch_response\n    ret = await self._get_client().chat.completions.create(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/resources/chat/completions/completions.py\", line 2678, in create\n    return await self._post(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1884, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1669, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': 'registry.ollama.ai/MedAIBase/MedGemma1.5:4b does not support tools', 'type': 'api_error', 'param': None, 'code': None}}\n",
+      "api": "chat_completions"
+    },
+    "provider_chatcompletions": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four",
+      "api": "provider_chat_completions"
+    },
+    "provider_responses": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four.",
+      "api": "provider_responses"
+    },
+    "raw_responses_api": {
+      "status": "PASS",
+      "error": null,
+      "output": "Four",
+      "response_id": "resp_767438",
+      "response_status": "completed",
+      "usage": {
+        "input_tokens": 31,
+        "output_tokens": 2
+      },
+      "api": "raw_responses"
+    },
+    "raw_responses_tools": {
+      "status": "FAIL",
+      "error": "Error code: 400 - {'error': {'message': 'registry.ollama.ai/MedAIBase/MedGemma1.5:4b does not support tools', 'type': 'api_error', 'param': None, 'code': None}}",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/ali/Downloads/Research 2026/kaggle_challenge/ollama_model_tests/agent_sdk_compat_test/test_agents_sdk_v2.py\", line 282, in test_raw_responses_with_tools\n    response = await client.responses.create(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/resources/responses/responses.py\", line 2480, in create\n    return await self._post(\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1884, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n  File \"/Users/ali/.pyenv/versions/3.9.18/lib/python3.9/site-packages/openai/_base_client.py\", line 1669, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.BadRequestError: Error code: 400 - {'error': {'message': 'registry.ollama.ai/MedAIBase/MedGemma1.5:4b does not support tools', 'type': 'api_error', 'param': None, 'code': None}}\n",
+      "api": "raw_responses_tools"
+    }
+  }
+}

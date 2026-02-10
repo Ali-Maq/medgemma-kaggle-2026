@@ -1,0 +1,23 @@
+* Host localhost:11434 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:11434...
+* connect to ::1 port 11434 from ::1 port 50125 failed: Connection refused
+*   Trying 127.0.0.1:11434...
+* Connected to localhost (127.0.0.1) port 11434
+> POST /api/chat HTTP/1.1
+> Host: localhost:11434
+> User-Agent: curl/8.7.1
+> Accept: */*
+> Content-Length: 178
+> Content-Type: application/x-www-form-urlencoded
+> 
+} [178 bytes data]
+* upload completely sent off: 178 bytes
+< HTTP/1.1 200 OK
+< Content-Type: application/json; charset=utf-8
+< Date: Mon, 09 Feb 2026 20:02:00 GMT
+< Content-Length: 1533
+< 
+{ [1533 bytes data]
+* Connection #0 to host localhost left intact

@@ -1,0 +1,191 @@
+{
+  "patients": {
+    "e4350e97-bb8c-70b7-9997-9e098cfacef8": {
+      "Encounter": [
+        {
+          "resourceType": "Encounter",
+          "id": "d58ae235-5c5f-87fe-cc21-d70d33a72d55",
+          "status": "finished"
+        },
+        {
+          "resourceType": "Encounter",
+          "id": "d9029a97-eeb9-f2c5-4cd4-61ae6b139b3d",
+          "status": "finished"
+        }
+      ],
+      "Condition": [
+        {
+          "resourceType": "Condition",
+          "id": "6decba93-5d9f-cb30-e654-b7ec7b81e367",
+          "code": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "91302008",
+                "display": "Sepsis (disorder)"
+              }
+            ],
+            "text": "Sepsis (disorder)"
+          },
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        },
+        {
+          "resourceType": "Condition",
+          "id": "14d862e2-8ac7-4279-a192-1c234eb651a1",
+          "code": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "76571007",
+                "display": "Septic shock (disorder)"
+              }
+            ],
+            "text": "Septic shock (disorder)"
+          },
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        }
+      ],
+      "MedicationAdministration": [
+        {
+          "resourceType": "MedicationAdministration",
+          "id": "3809d4c5-94e6-3ddf-6a39-2e9146c0a864",
+          "status": "completed",
+          "context": {
+            "reference": "Encounter/d58ae235-5c5f-87fe-cc21-d70d33a72d55"
+          },
+          "effectiveDateTime": "2009-11-26T11:51:45+00:00",
+          "medicationCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "242969",
+                "display": "4 ML norepinephrine 1 MG/ML Injection"
+              }
+            ],
+            "text": "4 ML norepinephrine 1 MG/ML Injection"
+          },
+          "reasonReference": [
+            {
+              "display": "Septic shock (disorder)",
+              "reference": "Condition/14d862e2-8ac7-4279-a192-1c234eb651a1"
+            }
+          ],
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        },
+        {
+          "resourceType": "MedicationAdministration",
+          "id": "df89c9f1-2554-66f6-64bb-f6b7c3064161",
+          "status": "completed",
+          "context": {
+            "reference": "Encounter/d58ae235-5c5f-87fe-cc21-d70d33a72d55"
+          },
+          "effectiveDateTime": "2009-11-26T10:21:45+00:00",
+          "medicationCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "1807510",
+                "display": "150 ML vancomycin 5 MG/ML Injection"
+              }
+            ],
+            "text": "150 ML vancomycin 5 MG/ML Injection"
+          },
+          "reasonReference": [
+            {
+              "display": "Sepsis (disorder)",
+              "reference": "Condition/6decba93-5d9f-cb30-e654-b7ec7b81e367"
+            }
+          ],
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        },
+        {
+          "resourceType": "MedicationAdministration",
+          "id": "e094073e-8fe8-a39a-a947-21b557524daf",
+          "status": "completed",
+          "context": {
+            "reference": "Encounter/d58ae235-5c5f-87fe-cc21-d70d33a72d55"
+          },
+          "effectiveDateTime": "2009-11-26T10:21:45+00:00",
+          "medicationCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "1659131",
+                "display": "piperacillin 2000 MG / tazobactam 250 MG Injection"
+              }
+            ],
+            "text": "piperacillin 2000 MG / tazobactam 250 MG Injection"
+          },
+          "reasonReference": [
+            {
+              "display": "Sepsis (disorder)",
+              "reference": "Condition/6decba93-5d9f-cb30-e654-b7ec7b81e367"
+            }
+          ],
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        },
+        {
+          "resourceType": "MedicationAdministration",
+          "id": "e1433d9e-8fde-54ce-2c88-909e5747fee0",
+          "status": "completed",
+          "context": {
+            "reference": "Encounter/d9029a97-eeb9-f2c5-4cd4-61ae6b139b3d"
+          },
+          "effectiveDateTime": "2006-02-07T12:55:18+00:00",
+          "medicationCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "1535362",
+                "display": "sodium fluoride 0.0272 MG/MG Oral Gel"
+              }
+            ],
+            "text": "sodium fluoride 0.0272 MG/MG Oral Gel"
+          },
+          "reasonCode": [
+            {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "103697008",
+                  "display": "Patient referral for dental care (procedure)"
+                }
+              ]
+            }
+          ],
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        }
+      ],
+      "DiagnosticReport": [
+        {
+          "resourceType": "DiagnosticReport",
+          "id": "f73ce6c6-e35b-4f35-a86c-45db02f822c4",
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "600-7",
+                "display": "Blood Culture, Routine"
+              }
+            ]
+          },
+          "subject": {
+            "reference": "Patient/e4350e97-bb8c-70b7-9997-9e098cfacef8"
+          }
+        }
+      ]
+    }
+  }
+}

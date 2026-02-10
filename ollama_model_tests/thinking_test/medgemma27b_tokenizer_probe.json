@@ -1,0 +1,77 @@
+{
+  "tokenizer_class": "GemmaTokenizer",
+  "samples": {
+    "<think>": {
+      "ids": [
+        236820,
+        36345,
+        236813
+      ],
+      "tokens": [
+        "<",
+        "think",
+        ">"
+      ]
+    },
+    "</think>": {
+      "ids": [
+        954,
+        36345,
+        236813
+      ],
+      "tokens": [
+        "</",
+        "think",
+        ">"
+      ]
+    },
+    "<unused94>": {
+      "ids": [
+        100
+      ],
+      "tokens": [
+        "<unused94>"
+      ]
+    },
+    "<unused95>": {
+      "ids": [
+        101
+      ],
+      "tokens": [
+        "<unused95>"
+      ]
+    },
+    "<start_of_turn>": {
+      "ids": [
+        105
+      ],
+      "tokens": [
+        "<start_of_turn>"
+      ]
+    },
+    "<end_of_turn>": {
+      "ids": [
+        106
+      ],
+      "tokens": [
+        "<end_of_turn>"
+      ]
+    },
+    "The sky is blue.": {
+      "ids": [
+        818,
+        7217,
+        563,
+        3730,
+        236761
+      ],
+      "tokens": [
+        "The",
+        "\u2581sky",
+        "\u2581is",
+        "\u2581blue",
+        "."
+      ]
+    }
+  }
+}

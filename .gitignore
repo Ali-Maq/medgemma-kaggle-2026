@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+.env
+
+# Large generated data files (regenerate with scripts)
+ollama_model_tests/fhir_agent_sdk/data/synthetic_fhir_store.generated.json
+ollama_model_tests/fhir_agent_sdk/data/synthetic_fhir_store.eval.json
+ollama_model_tests/fhir_agent_sdk/data/synthea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# uv cache
+.uv/

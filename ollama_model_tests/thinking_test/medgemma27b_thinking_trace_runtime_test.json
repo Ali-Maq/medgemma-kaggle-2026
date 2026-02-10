@@ -1,0 +1,215 @@
+{
+  "date_utc": "2026-02-09T22:32:17.773136Z",
+  "model": "medgemma27b-claim8k-thinkgate",
+  "cases": [
+    {
+      "name": "simple_think_true_no_tags",
+      "endpoint": "/api/chat",
+      "status": 200,
+      "error": null,
+      "content_len": 4,
+      "thinking_len": 0,
+      "tool_calls_count": 0,
+      "content_preview": "323\n",
+      "thinking_preview": "",
+      "eval_count": 5
+    },
+    {
+      "name": "math_think_true_explicit_tags",
+      "endpoint": "/api/chat",
+      "status": 200,
+      "error": null,
+      "content_len": 4,
+      "thinking_len": 952,
+      "tool_calls_count": 0,
+      "content_preview": "1517",
+      "thinking_preview": "To calculate 37 * 41, I can use the standard multiplication algorithm or break it down into smaller parts.\n\nMethod 1: Standard Algorithm\n   ",
+      "eval_count": 443
+    },
+    {
+      "name": "math_think_false_explicit_tags",
+      "endpoint": "/api/chat",
+      "status": 200,
+      "error": null,
+      "content_len": 972,
+      "thinking_len": 0,
+      "tool_calls_count": 0,
+      "content_preview": "<think>To calculate 37 * 41, I can use the standard multiplication algorithm or break it down into smaller parts.\n\nMethod 1: Standard Algori",
+      "thinking_preview": "",
+      "eval_count": 443
+    },
+    {
+      "name": "tool_think_true_explicit_tags",
+      "endpoint": "/api/chat",
+      "status": 200,
+      "error": null,
+      "content_len": 0,
+      "thinking_len": 312,
+      "tool_calls_count": 1,
+      "content_preview": "",
+      "thinking_preview": "The user wants me to think about something and then use the `get_weather` tool to retrieve the weather information for Boston. I should firs",
+      "eval_count": 92
+    },
+    {
+      "name": "tool_think_true_normal",
+      "endpoint": "/api/chat",
+      "status": 200,
+      "error": null,
+      "content_len": 0,
+      "thinking_len": 0,
+      "tool_calls_count": 1,
+      "content_preview": "",
+      "thinking_preview": "",
+      "eval_count": 26
+    },
+    {
+      "name": "v1_math_think_true_explicit_tags",
+      "endpoint": "/v1/chat/completions",
+      "status": 200,
+      "message_keys": [
+        "role",
+        "content",
+        "reasoning"
+      ],
+      "content_len": 4,
+      "tool_calls_count": 0,
+      "content_preview": "1517",
+      "usage": {
+        "prompt_tokens": 34,
+        "completion_tokens": 443,
+        "total_tokens": 477
+      }
+    }
+  ],
+  "stream_case": {
+    "name": "stream_tool_think_true_explicit_tags",
+    "endpoint": "/api/chat(stream=true)",
+    "chunks": 62,
+    "thinking_chunks": 60,
+    "tool_call_chunks": 1,
+    "sample_first_chunks": [
+      {
+        "i": 1,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": "The",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 2,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " user",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 3,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " wants",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 4,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " me",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 5,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " to",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 6,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " think",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 7,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " about",
+        "content_piece": "",
+        "has_tool_calls": false
+      },
+      {
+        "i": 8,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "thinking_piece": " something",
+        "content_piece": "",
+        "has_tool_calls": false
+      }
+    ],
+    "tail": [
+      {
+        "done": false,
+        "done_reason": null,
+        "keys": [
+          "role",
+          "content",
+          "thinking"
+        ],
+        "has_tool_calls": false,
+        "has_thinking": true
+      },
+      {
+        "done": false,
+        "done_reason": null,
+        "keys": [
+          "role",
+          "content",
+          "tool_calls"
+        ],
+        "has_tool_calls": true,
+        "has_thinking": false
+      },
+      {
+        "done": true,
+        "done_reason": "stop",
+        "keys": [
+          "role",
+          "content"
+        ],
+        "has_tool_calls": false,
+        "has_thinking": false
+      }
+    ]
+  }
+}

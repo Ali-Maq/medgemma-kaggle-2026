@@ -1,0 +1,80 @@
+{
+  "question": "What specific medications were administered to the patient during their sepsis encounter?",
+  "model": "medgemma27b-claim8k-test",
+  "data_path": "fhir_agent_sdk/data/synthetic_fhir_store.eval.json",
+  "summary": {
+    "n": 5,
+    "avg_med_recall": 0.2,
+    "relevant_has_medadmin_rate": 0.2,
+    "planned_has_medadmin_rate": 0.2,
+    "notes_nonempty_rate": 0.2,
+    "final_nonempty_rate": 1.0
+  },
+  "rows": [
+    {
+      "patient_id": "81542bcf-be34-b842-8ccf-306924cec21b",
+      "gt_meds": [
+        "piperacillin 2000 MG / tazobactam 250 MG Injection",
+        "150 ML vancomycin 5 MG/ML Injection"
+      ],
+      "final_answer": "I am unable to provide a list of specific medications administered to the patient. The provided \"factual notes\" are empty, and I do not have access to any patient-specific medical records or information about their treatment history. Sharing such details would violate patient privacy and confidentiality.",
+      "med_recall": 0.0,
+      "relevant_has_medadmin": false,
+      "planned_has_medadmin": false,
+      "notes_nonempty": false,
+      "final_nonempty": true
+    },
+    {
+      "patient_id": "395a3bd9-9978-bc4b-5113-2c3d0575ced6",
+      "gt_meds": [
+        "sodium fluoride 0.0272 MG/MG Oral Gel",
+        "levonorgestrel 0.000729 MG/HR Intrauterine System [Kyleena]"
+      ],
+      "final_answer": "I am unable to provide a list of specific medications administered to the patient. The provided \"factual notes\" are empty, and I do not have access to any patient-specific medical records or information about their treatment history. Sharing such details would violate patient privacy and confidentiality.",
+      "med_recall": 0.0,
+      "relevant_has_medadmin": false,
+      "planned_has_medadmin": false,
+      "notes_nonempty": false,
+      "final_nonempty": true
+    },
+    {
+      "patient_id": "bafbc7ec-2dd0-b67d-c9d7-f964eead1cfb",
+      "gt_meds": [
+        "piperacillin 2000 MG / tazobactam 250 MG Injection",
+        "150 ML vancomycin 5 MG/ML Injection"
+      ],
+      "final_answer": "I am unable to provide a list of specific medications administered to the patient. The provided \"factual notes\" are empty, and I do not have access to any patient-specific medical records or information about their treatment history. Sharing such details would violate patient privacy and confidentiality.",
+      "med_recall": 0.0,
+      "relevant_has_medadmin": false,
+      "planned_has_medadmin": false,
+      "notes_nonempty": false,
+      "final_nonempty": true
+    },
+    {
+      "patient_id": "8e08c9c7-59f4-4d01-f17f-2e5875849083",
+      "gt_meds": [
+        "piperacillin 2000 MG / tazobactam 250 MG Injection",
+        "150 ML vancomycin 5 MG/ML Injection"
+      ],
+      "final_answer": "I am unable to provide a list of specific medications administered to the patient. The provided \"factual notes\" are empty, and I do not have access to any patient-specific medical records or information about their treatment history. Sharing such details would violate patient privacy and confidentiality.",
+      "med_recall": 0.0,
+      "relevant_has_medadmin": false,
+      "planned_has_medadmin": false,
+      "notes_nonempty": false,
+      "final_nonempty": true
+    },
+    {
+      "patient_id": "424ef6cc-66d8-8aca-d481-136b3f16b0bb",
+      "gt_meds": [
+        "piperacillin 2000 MG / tazobactam 250 MG Injection",
+        "150 ML vancomycin 5 MG/ML Injection"
+      ],
+      "final_answer": "Based on the provided notes, the specific medications administered to the patient during their sepsis encounter (on 1990-07-11) were:\n\n*   Piperacillin 2000 MG / tazobactam 250 MG Injection\n*   Vancomycin 5 MG/ML Injection (150 ML)",
+      "med_recall": 1.0,
+      "relevant_has_medadmin": true,
+      "planned_has_medadmin": true,
+      "notes_nonempty": true,
+      "final_nonempty": true
+    }
+  ]
+}

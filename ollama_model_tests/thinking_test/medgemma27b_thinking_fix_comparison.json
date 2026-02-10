@@ -1,0 +1,197 @@
+{
+  "date_utc": "2026-02-09T22:39:23.737004Z",
+  "models": {
+    "medgemma27b-claim8k-test": {
+      "simple_think_true": {
+        "error": "\"medgemma27b-claim8k-test\" does not support thinking",
+        "content_len": 0,
+        "thinking_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "",
+        "thinking_preview": "",
+        "eval_count": null
+      },
+      "simple_think_false": {
+        "error": null,
+        "content_len": 604,
+        "thinking_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "To calculate 37 * 41, we can use the standard multiplication method:\n\n   37\nx 41\n----\n   37  (37 * 1",
+        "thinking_preview": "",
+        "eval_count": 351
+      },
+      "tool_think_true": {
+        "error": "\"medgemma27b-claim8k-test\" does not support thinking",
+        "content_len": 0,
+        "thinking_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "",
+        "thinking_preview": "",
+        "eval_count": null
+      },
+      "v1_simple_think_true": {
+        "message_keys": [
+          "role",
+          "content"
+        ],
+        "content_len": 604,
+        "reasoning_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "To calculate 37 * 41, we can use the standard multiplication method:\n\n   37\nx 41\n----\n   37  (37 * 1",
+        "reasoning_preview": "",
+        "usage": {
+          "prompt_tokens": 18,
+          "completion_tokens": 351,
+          "total_tokens": 369
+        }
+      },
+      "v1_tool_think_true": {
+        "message_keys": [
+          "role",
+          "content",
+          "tool_calls"
+        ],
+        "content_len": 0,
+        "reasoning_len": 0,
+        "tool_calls_count": 1,
+        "content_preview": "",
+        "reasoning_preview": "",
+        "usage": {
+          "prompt_tokens": 166,
+          "completion_tokens": 26,
+          "total_tokens": 192
+        }
+      }
+    },
+    "medgemma27b-claim8k-thinkgate": {
+      "simple_think_true": {
+        "error": null,
+        "content_len": 604,
+        "thinking_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "To calculate 37 * 41, we can use the standard multiplication method:\n\n   37\nx 41\n----\n   37  (37 * 1",
+        "thinking_preview": "",
+        "eval_count": 351
+      },
+      "simple_think_false": {
+        "error": null,
+        "content_len": 604,
+        "thinking_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "To calculate 37 * 41, we can use the standard multiplication method:\n\n   37\nx 41\n----\n   37  (37 * 1",
+        "thinking_preview": "",
+        "eval_count": 351
+      },
+      "tool_think_true": {
+        "error": null,
+        "content_len": 0,
+        "thinking_len": 0,
+        "tool_calls_count": 1,
+        "content_preview": "",
+        "thinking_preview": "",
+        "eval_count": 26
+      },
+      "v1_simple_think_true": {
+        "message_keys": [
+          "role",
+          "content"
+        ],
+        "content_len": 604,
+        "reasoning_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "To calculate 37 * 41, we can use the standard multiplication method:\n\n   37\nx 41\n----\n   37  (37 * 1",
+        "reasoning_preview": "",
+        "usage": {
+          "prompt_tokens": 18,
+          "completion_tokens": 351,
+          "total_tokens": 369
+        }
+      },
+      "v1_tool_think_true": {
+        "message_keys": [
+          "role",
+          "content",
+          "tool_calls"
+        ],
+        "content_len": 0,
+        "reasoning_len": 0,
+        "tool_calls_count": 1,
+        "content_preview": "",
+        "reasoning_preview": "",
+        "usage": {
+          "prompt_tokens": 166,
+          "completion_tokens": 26,
+          "total_tokens": 192
+        }
+      }
+    },
+    "medgemma27b-claim8k-thinkauto2": {
+      "simple_think_true": {
+        "error": null,
+        "content_len": 0,
+        "thinking_len": 1050,
+        "tool_calls_count": 0,
+        "content_preview": "",
+        "thinking_preview": "To calculate 37 * 41, I can use the standard multiplication algorithm or break it down into smaller ",
+        "eval_count": 530
+      },
+      "simple_think_false": {
+        "error": null,
+        "content_len": 648,
+        "thinking_len": 0,
+        "tool_calls_count": 0,
+        "content_preview": "To calculate 37 * 41, we can use the standard multiplication method:\n\n   37\nx  41\n------\n   37  (1 x",
+        "thinking_preview": "",
+        "eval_count": 383
+      },
+      "tool_think_true": {
+        "error": null,
+        "content_len": 0,
+        "thinking_len": 151,
+        "tool_calls_count": 1,
+        "content_preview": "",
+        "thinking_preview": "The user wants to know the weather in Boston. I should use the `get_weather` tool for this. The tool",
+        "eval_count": 66
+      },
+      "v1_simple_think_true": {
+        "message_keys": [
+          "role",
+          "content",
+          "reasoning"
+        ],
+        "content_len": 0,
+        "reasoning_len": 1050,
+        "tool_calls_count": 0,
+        "content_preview": "",
+        "reasoning_preview": "To calculate 37 * 41, I can use the standard multiplication algorithm or break it down into smaller ",
+        "usage": {
+          "prompt_tokens": 22,
+          "completion_tokens": 530,
+          "total_tokens": 552
+        }
+      },
+      "v1_tool_think_true": {
+        "message_keys": [
+          "role",
+          "content",
+          "reasoning",
+          "tool_calls"
+        ],
+        "content_len": 0,
+        "reasoning_len": 151,
+        "tool_calls_count": 1,
+        "content_preview": "",
+        "reasoning_preview": "The user wants to know the weather in Boston. I should use the `get_weather` tool for this. The tool",
+        "usage": {
+          "prompt_tokens": 170,
+          "completion_tokens": 66,
+          "total_tokens": 236
+        }
+      }
+    }
+  },
+  "tokenizer_probe": {
+    "error": "tokenizer parse failed",
+    "stdout_tail": ""
+  }
+}

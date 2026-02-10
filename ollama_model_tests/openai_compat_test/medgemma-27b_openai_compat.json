@@ -1,0 +1,55 @@
+{
+  "v1_models": true,
+  "basic_chat": {
+    "id": "chatcmpl-755",
+    "object": "chat.completion",
+    "created": 1770666153,
+    "model": "hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hello there!\n"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 5,
+      "total_tokens": 20
+    }
+  },
+  "tools": {
+    "error": {
+      "message": "hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M does not support tools",
+      "type": "api_error",
+      "param": null,
+      "code": null
+    }
+  },
+  "json_format": {
+    "id": "chatcmpl-295",
+    "object": "chat.completion",
+    "created": 1770666486,
+    "model": "hf.co/unsloth/medgemma-27b-it-GGUF:Q4_K_M",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"name\": \"Dr. Anya Sharma\",\n  \"age\": 42,\n  \"occupation\": \"Cardiologist\"\n}"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 34,
+      "total_tokens": 60
+    }
+  }
+}
